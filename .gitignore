@@ -69,3 +69,43 @@ data/chrome_agent_*/RunningChromeVersion
 
 # graft's local graph cache — regenerable, not committed (run `graft build`).
 /graft/
+
+# Browser profiles and authenticated session state
+/data/chrome_primeopinion/
+/data/cloak_profile/
+/data/chrome_agent_*/
+
+# Local account configuration, OAuth credentials/tokens, and credential fallback files
+/data/config.yaml
+/data/gmail.json
+/data/gmail_oauth_client.json
+/data/gmail_oauth_token.json
+/data/credentials/
+/survey_agent/data/credentials/
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Personal survey profile, answers, and agent runtime state
+/data/profile.json
+/data/profile_history.json
+/data/survey_answers.json
+/data/unknown_questions.json
+/data/checkpoint.json
+/data/agent_state.json
+/data/ab_balance.json
+/data/cdp_url
+
+# Run logs, screenshots, and local debug output
+/data/*.log
+/data/smoke/
+/data/*.png
+/data/*.jpg
+/data/*.jpeg
+/data/*.webp
+/appmap.log
+
+# Per-machine assistant settings, not shared project instructions or skills
+/.claude/settings.local.json
+/.letta/settings.local.json
