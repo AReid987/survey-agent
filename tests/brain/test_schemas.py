@@ -72,7 +72,7 @@ def test_event_record_rejects_bad_event_id():
             event_type="captcha_failed",
             context_hash="0" * 64,
             session_id="sess-1",
-            created_at="2026-07-16T14:30:22+00:00",
+            created_at="2026-10-27T10:00:00+00:00",
         )
 
 
@@ -83,6 +83,6 @@ def test_event_record_accepts_valid_payload():
         event_type="captcha_failed",
         context_hash="a" * 64,
         session_id="sess-1",
-        created_at="2026-07-16T14:30:22+00:00",
+        created_at="2026-10-27T10:00:00+00:00",
     )
     assert rec.site == "branded_surveys"

@@ -51,7 +51,7 @@ def test_session_start_triggers_digest(tmp_data_dir, brain_dir, monkeypatch):
                 event_type="captcha_failed",
                 context_hash="a" * 64,
                 session_id=f"prev-{i}",
-                created_at="2026-07-16T14:30:22+00:00",
+                created_at="2026-10-27T10:00:00+00:00",
             )
         )
     store.mark_promotion(store.recent(site="branded_surveys", event_type="captcha_failed", limit=1)[0])

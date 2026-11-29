@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Top Surveys",
+    "url": "https://app.topsurveys.app/surveys",
+    "id": "0AAC76BF271577FD22CA272DFDE5EDFB"
+  },
+  {
+    "title": "SurveyStreak – Earn Money by sharing your opinion",
+    "url": "https://www.surveystreak.com/?page=dashboard",
+    "id": "2383174D9084D2DA4D5D7EEF1762159D"
+  },
+  {
+    "title": "Tab Search",
+    "url": "chrome://tab-search.top-chrome/",
+    "id": "8B53FBDA273914ADC45E400E309304B2"
+  },
+  {
+    "title": "New Tab",
+    "url": "chrome://newtab/",
+    "id": "435B48DCD314FEB3B16740D62DC2941A"
+  },
+  {
+    "title": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+    "url": "chrome-untrusted://new-tab-page/one-google-bar?paramsencoded=",
+    "id": "2A4E19DD56A777ABA99545A4F86A2B64"
+  },
+  {
+    "title": "",
+    "url": "",
+    "id": "66E513A8A6EAF3FBF08665FFC1A26469"
+  },
+  {
+    "title": "Google",
+    "url": "https://www.google.com/",
+    "id": "9CD7107E4D800F5B90E0A46C0BABD425"
+  },
+  {
+    "title": "Welcome to ego (𝘭𝘪𝘵𝘦)",
+    "url": "chrome://welcome/",
+    "id": "15B2BAB36CC7BB70CABFD6BF81F8189F"
+  }
+]

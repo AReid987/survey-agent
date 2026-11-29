@@ -9,7 +9,7 @@ from survey_agent.brain.schemas import EventRecord
 from survey_agent.brain.store import FailureStore
 
 
-def _event(suffix: str, created_at: str = "2026-07-16T14:30:22+00:00") -> EventRecord:
+def _event(suffix: str, created_at: str = "2026-10-27T10:00:00+00:00") -> EventRecord:
     return EventRecord(
         event_id=str(uuid.uuid4()),
         site="branded_surveys",

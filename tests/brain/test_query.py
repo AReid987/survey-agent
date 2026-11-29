@@ -56,7 +56,7 @@ def test_query_rules_reads_yaml(brain_dir):
     args:
       solver: 2captcha_api
   confidence_evidence: 5
-  created_at: '2026-07-16T14:30:22+00:00'
+  created_at: '2026-10-27T10:00:00+00:00'
   source_digest_run: run-1
   status: active
   supersedes: null

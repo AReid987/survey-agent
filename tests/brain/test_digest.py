@@ -23,7 +23,7 @@ def _bootstrap_promotions(store: FailureStore) -> None:
                 event_type="captcha_failed",
                 context_hash="a" * 64,
                 session_id=f"sess-{i}",
-                created_at="2026-07-16T14:30:22+00:00",
+                created_at="2026-10-27T10:00:00+00:00",
             )
         )
     last = EventRecord(
@@ -32,7 +32,7 @@ def _bootstrap_promotions(store: FailureStore) -> None:
         event_type="captcha_failed",
         context_hash="a" * 64,
         session_id="sess-final",
-        created_at="2026-07-16T14:30:22+00:00",
+        created_at="2026-10-27T10:00:00+00:00",
     )
     store.append(last)
     store.mark_promotion(last)
@@ -58,7 +58,7 @@ def test_run_digest_writes_rules_yaml(brain_dir, fake_llm, tmp_data_dir):  # noq
                         "args": {"solver": "2captcha_api"},
                     },
                     "confidence_evidence": 3,
-                    "created_at": "2026-07-16T14:30:22+00:00",
+                    "created_at": "2026-10-27T10:00:00+00:00",
                     "source_digest_run": "test",
                     "status": "active",
                     "supersedes": None,

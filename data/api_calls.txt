@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://api.primesurveys.com/qualification",
+    "method": "POST"
+  },
+  {
+    "url": "https://api.primesurveys.com/qualification",
+    "method": "OPTIONS"
+  },
+  {
+    "status": 200,
+    "url": "https://api.primesurveys.com/qualification"
+  },
+  {
+    "status": 200,
+    "url": "https://api.primesurveys.com/qualification"
+  }
+]

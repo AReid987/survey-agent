@@ -15,7 +15,7 @@ def test_brain_status_reports_pending_promotions(tmp_data_dir, brain_dir):  # no
             {
                 "run_id": "20260716T143022Z-aaaaaaaa",
                 "trigger": "manual",
-                "started_at": "2026-07-16T14:30:22+00:00",
+                "started_at": "2026-10-27T10:00:00+00:00",
                 "finished_at": "2026-07-16T14:30:25+00:00",
                 "status": "ok",
                 "rules_added": 1,

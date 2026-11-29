@@ -23,7 +23,7 @@ def _event(
         context={"challenge_type": "iframe_grid"},
         outcome={"solver": "vision_llm"},
         session_id=session_id,
-        created_at="2026-07-16T14:30:22+00:00",
+        created_at="2026-10-27T10:00:00+00:00",
     )
 
 

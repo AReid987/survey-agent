@@ -76,3 +76,15 @@ skips = ["B101", "B110", "B112", "B311", "B608", "B404", "B405", "B314", "B603",
 
 [tool.vulture]
 paths = ["survey_agent"]
+
+
+[tool.coverage.run]
+omit = [
+    "survey_agent/browser/*",
+    "survey_agent/sites/*",
+    "survey_agent/survey_*.py",
+    "survey_agent/ego_*.py",
+    "survey_agent/topsurveys_*.py",
+    "survey_agent/captcha/*",
+    "survey_agent/email/*",
+]

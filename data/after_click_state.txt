@@ -1,0 +1,63 @@
+{
+  "url": "https://app.topsurveys.app/surveys",
+  "textLen": 548,
+  "text": "Earn\nSurveys\nGames\nAccount\nReload\nQualification\nJust a few questions before the survey\nWhat is your current employment status?\nI can't answer this question\nEmployed full-time\nEmployed part-time\nSelf-employed full-time\nSelf-employed part-time\nActive military\nInactive military/Veteran\nTemporarily unemployed\nFull-time homemaker\nRetired\nStudent\nDisabled\nPrefer not to answer\nBalance:\n$ 2.50 USD\n$2.50 / $5.00\nCashout\n1/7\nAccount statistics\n$ 32.75 USD\nTotal earnings\n40\nSurveys Completed\n5\nRewards Redeemed\nGames Activities\nEarn\nSurveys\nGames\nAccount",
+  "iframes": [],
+  "newElements": [
+    {
+      "tag": "DIV",
+      "text": "Qualification\nJust a few questions before the survey\nWhat is your current employment status?\nI can't answer this question\nEmployed full-time\nEmployed part-time\nSelf-employed full-time\nSelf-employed pa",
+      "cls": "popup-container"
+    },
+    {
+      "tag": "DIV",
+      "text": "",
+      "cls": "popup-header__script-modal"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "",
+      "cls": "popup-button"
+    },
+    {
+      "tag": "DIV",
+      "text": "Qualification\nJust a few questions before the survey\nWhat is your current employment status?\nI can't answer this question\nEmployed full-time\nEmployed part-time\nSelf-employed full-time\nSelf-employed pa",
+      "cls": "popup-content"
+    },
+    {
+      "tag": "BUTTON",
+      "text": "I can't answer this question",
+      "cls": "skip-question-button p-btn p-btn--text p-btn--grey p-btn--small p-btn--radius-0 p-btn--none"
+    },
+    {
+      "tag": "DIV",
+      "text": "Employed full-time\nEmployed part-time\nSelf-employed full-time\nSelf-employed part-time\nActive military\nInactive military/Veteran\nTemporarily unemployed\nFull-time homemaker\nRetired\nStudent\nDisabled\nPref",
+      "cls": "question-answers"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "Reload",
+      "cls": "p-btn p-btn--fill p-btn--primary p-btn--normal p-btn--radius"
+    },
+    {
+      "text": "",
+      "cls": "popup-button"
+    },
+    {
+      "text": "I can't answer this question",
+      "cls": "skip-question-button p-btn p-btn--text p-btn--grey p-btn--sm"
+    },
+    {
+      "text": "Cashout",
+      "cls": "balance-card-cashout p-btn p-btn--outline p-btn--grey p-btn-"
+    },
+    {
+      "text": "1/7",
+      "cls": "streak-button p-btn p-btn--outline p-btn--grey p-btn--small "
+    }
+  ],
+  "radioInputs": 12,
+  "selectElements": 0,
+  "integrationContainer": "<span data-v-bf310e88=\"\" style=\"width: 0px; height: 0px;\"><img src=\"https://api.prsrvy.com/pmr/adpixel.gif?client=90003&amp;cmp=BIM&amp;c1=9a48cc12-6a2d-4583-9c70-6dcfabae7576&amp;c2=136.49.110.111&amp;c3=2CE3E573-3756-4ED6-A770-E9DB2D60DFBD\" width=\"1\" height=\"1\" style=\"opacity: 0\"></span><!----><div data-v-845f860b=\"\" class=\"common-page\" data-test-id=\"\"><div data-v-90e1b929=\"\" class=\"common-notice scroll\" data-test-id=\"\"><!----><div data-v-90e1b929=\"\" class=\"common-notice-content\"><div data-v-9"
+}

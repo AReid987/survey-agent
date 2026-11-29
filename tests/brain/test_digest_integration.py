@@ -29,7 +29,7 @@ def test_call_llm_uses_injected_provider(brain_dir, tmp_data_dir):
                 event_type="captcha_failed",
                 context_hash="a" * 64,
                 session_id="sess-1",
-                created_at="2026-07-16T14:30:22+00:00",
+                created_at="2026-10-27T10:00:00+00:00",
             )
         )
         store.append(
@@ -39,7 +39,7 @@ def test_call_llm_uses_injected_provider(brain_dir, tmp_data_dir):
                 event_type="captcha_failed",
                 context_hash="a" * 64,
                 session_id="sess-2",
-                created_at="2026-07-16T14:30:22+00:00",
+                created_at="2026-10-27T10:00:00+00:00",
             )
         )
         store.append(
@@ -49,7 +49,7 @@ def test_call_llm_uses_injected_provider(brain_dir, tmp_data_dir):
                 event_type="captcha_failed",
                 context_hash="a" * 64,
                 session_id="sess-3",
-                created_at="2026-07-16T14:30:22+00:00",
+                created_at="2026-10-27T10:00:00+00:00",
             )
         )
         digest_mod.run_digest("test_capture", store, None, tmp_data_dir)
